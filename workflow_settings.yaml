@@ -1,0 +1,5 @@
+defaultProject: project-7a0e4bc5-53ab-4d27-a09
+defaultLocation: EU
+defaultDataset: dataform
+defaultAssertionDataset: dataform_assertions
+dataformCoreVersion: 3.0.42
